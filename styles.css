@@ -1,0 +1,200 @@
+:root {
+    --cor-primaria: #000;
+    --cor-secundaria: #fff;
+    --cor-primaria-transparente: rgba(0, 0, 0, 0.6);
+}
+
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+}
+
+.divContainer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.headerCabecalho {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    padding: 0.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed; /* Fixado no topo para o efeito de paginação */
+    width: 100%;
+    z-index: 1000;
+}
+
+.divLogoContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.imgLogoHeader {
+    height: 40px; /* Ajuste o tamanho conforme necessário */
+    width: auto;
+}
+
+.h1LogoHeader {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ulNavegacao {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.aLink {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+.aLink:hover {
+    opacity: 0.7;
+}
+
+.sectionIntroducao, .sectionCultura, .sectionPaixao, .sectionVelocistas, .sectionPremiumRush {
+    height: 100vh;
+    display: flex;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+}
+
+.sectionIntroducao {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    background-image: linear-gradient(var(--cor-primaria-transparente), var(--cor-primaria-transparente)), url('img/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--cor-secundaria);
+}
+
+.sectionCultura, .sectionPaixao, .sectionVelocistas, .sectionPremiumRush {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+}
+
+.divColunaTexto, .divColunaImagem {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 80px;
+    transition: transform 1.2s ease-in-out, background-color 0.8s ease-in-out, color 0.8s ease-in-out;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sectionCultura .divColunaTexto { background-color: var(--cor-secundaria); color: var(--cor-secundaria); transform: translateX(0); }
+.sectionCultura .divColunaImagem { background-image: url('img/bg2.jpg'); transform: translateX(0); }
+
+.sectionPaixao .divColunaImagem { background-image: url('img/bg3.jpg'); transform: translateX(0); }
+.sectionPaixao .divColunaTexto { background-color: var(--cor-secundaria); color: var(--cor-secundaria); transform: translateX(0); }
+
+.sectionVelocistas .divColunaTexto { background-color: var(--cor-secundaria); color: var(--cor-secundaria); transform: translateX(0); }
+.sectionVelocistas .divColunaImagem { background-image: url('img/bg4.jpg'); transform: translateX(0); }
+
+.sectionPremiumRush .divColunaImagem { background-image: url('img/bg5.jpg'); transform: translateX(0); }
+.sectionPremiumRush .divColunaTexto { background-color: var(--cor-secundaria); color: var(--cor-secundaria); transform: translateX(0); }
+
+
+.sectionCultura:hover .divColunaTexto {
+    transform: translateX(100%);
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+.sectionCultura:hover .divColunaImagem {
+    transform: translateX(-100%);
+}
+
+.sectionPaixao:hover .divColunaImagem {
+    transform: translateX(100%);
+}
+.sectionPaixao:hover .divColunaTexto {
+    transform: translateX(-100%);
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+.sectionVelocistas:hover .divColunaTexto {
+    transform: translateX(100%);
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+.sectionVelocistas:hover .divColunaImagem {
+    transform: translateX(-100%);
+}
+
+.sectionPremiumRush:hover .divColunaImagem {
+    transform: translateX(100%);
+}
+.sectionPremiumRush:hover .divColunaTexto {
+    transform: translateX(-100%);
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+.h1TituloPrincipal {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.h2TituloSecundario {
+    font-size: 3.5rem; 
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    text-align: left; 
+    width: 100%;
+}
+
+.pTextoCultura, .pTextoPaixao {
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: left;
+    width: 100%;
+}
+
+.footerRodape {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    padding: 3rem 1rem;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.pTextoRodape {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.pAutor {
+    font-size: 0.9rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
